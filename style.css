@@ -1,0 +1,123 @@
+/*Configurações gerais da pag*/
+body {
+
+    font-family: Arial, sans-serif;
+    background-color: #e6e6fa;
+    text-align: center;
+    margin: 0;
+    padding: 40px 20px;
+    box-sizing: border-box;
+
+}
+
+/*Título */ 
+h1 {
+    color: #333333;
+
+}
+
+/* Campo de digitação */
+input { 
+    padding: 10px;
+    width: min(250px,100%);
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+
+}
+
+/* Botão Add */
+button {
+    padding: 10px 15px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+
+}
+
+/* Mouse botão */ 
+button:hover {
+    background-color: #45a049;
+
+}
+
+/* Lista de tarefas */
+ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+
+/* Organização de cada tarefa */
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-sizing: border-box;
+    width: min(100%, 420px);
+    padding: 12px;
+    margin: 12px auto;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Texto da tarefa */
+.texto-tarefa {
+    flex: 1;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+/* Tarefa concluída */
+.texto-tarefa.concluida {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Botão de concluir */
+.btn-concluir {
+    background-color: #e5f3e9;
+    color: #218344;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 7px 12px;
+    flex-shrink: 0;
+}
+
+/* Botão de remover */
+.btn-remover {
+    background-color: #fbe8e8;
+    color: #c34c4c;
+    padding: 8px 10px;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+/* Efeito ao passar o mouse */
+.btn-concluir:hover {
+    background-color: #cce8d4;
+}
+
+.btn-remover:hover {
+    background-color: #f4d1d1;
+}
+
+/*Celular */
+@media (max-width:480px) {
+    body { 
+        padding: 25px 12px;
+    }
+    li {
+        gap: 8px;
+        padding: 10px;
+
+    }
+    button { 
+        padding: 9px 10px;
+    }
+}
